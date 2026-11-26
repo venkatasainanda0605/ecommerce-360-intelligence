@@ -44,6 +44,11 @@ Raw datasets and generated databases are excluded from this repository. Source d
 The pipeline is implemented across eight Python scripts and seven SQL files. See the `python/` and `sql/` directories.
 
 ## Data Model
+![Power BI Data Model](docs/screenshots/07_data_model.png)
+
+![Power BI Data Model](docs/screenshots/08_data_model.png)
+
+![Power BI Data Model](docs/screenshots/09_data_model.png)
 
 The main analytical model separates order-level and order-item-level facts.
 
@@ -79,20 +84,36 @@ Delivered merchandise excludes freight charges. Delivery timing metrics use a va
 ### 1. Executive Overview
 Business KPIs, monthly merchandise performance, regional rankings, product categories, dynamic metric selection, bookmarks, and collapsible filters.
 
+## Power BI Dashboards
+
+### 1. Executive Overview
+
+Business KPIs, monthly merchandise performance, regional
+rankings, product categories, dynamic metric selection,
+bookmarks, and collapsible filters.
+![Executive Overview Dashboard](docs/screenshots/01_executive_overview.png)
+
+
 ### 2. Customer Intelligence
 Delivered buyers, repeat purchase behavior, historical purchase-frequency segments, customer value tiers, and acquisition trends.
+![Customer Intelligence](docs/screenshots/02_customer_intelligence.png)
+
 
 ### 3. Customer Cohort Analysis
 Monthly acquisition cohorts, repeat-purchase retention heatmap, acquisition filters, and cohort-age comparisons.
+![Customer Cohort Analysis](docs/screenshots/03_customer_cohorts.png)
 
 ### 4. Geographic Sales
 Brazilian customer-state merchandise map, top states, top cities, delivery performance, and regional drillthrough navigation.
+![Geographic Sales](docs/screenshots/04_geographic_sales.png)
 
 ### 5. Delivery & Customer Experience
 On-time delivery, late orders, delivery duration, monthly reliability trends, and customer reviews by delivery outcome.
+![Delivery & Customer Experience](docs/screenshots/05_delivery_experience.png)
 
 ### 6. Product Performance
 Delivered merchandise, units, distinct products, category rankings, merchandise trends, category contribution, and a detailed performance table.
+![Product Performance](docs/screenshots/06_product_performance.png)
 
 **Interactive Features:** Report-page tooltips, state-level drillthrough, slicers, cross-filtering, dynamic DAX measures, bookmarks, and date intelligence.
 
@@ -157,3 +178,5 @@ Python data processing · SQL analytics · Data quality validation · Star-schem
 ---
 
 **Dataset attribution:** Olist Brazilian E-Commerce Public Dataset, distributed on Kaggle.
+
+[def]: docs/screenshots/02_customer_intelligence.png
