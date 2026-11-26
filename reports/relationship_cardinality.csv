@@ -1,0 +1,4 @@
+table,orders_represented,orders_with_multiple_rows,maximum_rows_per_order
+items,98666,9803,21
+payments,99440,2961,29
+reviews,98673,547,3

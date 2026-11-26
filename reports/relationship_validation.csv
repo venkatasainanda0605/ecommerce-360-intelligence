@@ -1,0 +1,10 @@
+child_table,child_column,parent_table,parent_column,missing_child_key_rows,unmatched_child_rows,unmatched_distinct_keys
+orders,customer_id,customers,customer_id,0,0,0
+items,order_id,orders,order_id,0,0,0
+items,product_id,products,product_id,0,0,0
+items,seller_id,sellers,seller_id,0,0,0
+payments,order_id,orders,order_id,0,0,0
+reviews,order_id,orders,order_id,0,0,0
+products,product_category_name,categories,product_category_name,610,13,2
+customers,customer_zip_code_prefix,geolocation,geolocation_zip_code_prefix,0,278,157
+sellers,seller_zip_code_prefix,geolocation,geolocation_zip_code_prefix,0,7,7

@@ -1,0 +1,37 @@
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Raw and generated data
+data/raw/
+data/processed/
+data/dashboard/
+
+# Databases
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Temporary files
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+
+# Power BI data exports
+data/powerbi/
+
+# Local credentials and settings
+.env
+.env.*
+!.env.example
+.vscode/
+
+# Archives and temporary Power BI files
+*.zip
+*.tmp
+*.bak
+*.pbit.tmp

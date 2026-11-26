@@ -1,0 +1,24 @@
+Metric,Actual,Expected,Result
+Total orders,99441,99441,PASS
+Delivered orders,96478,96478,PASS
+On-time eligible orders,96470,96470,PASS
+On-time deliveries,89936,89936,PASS
+Total payment records,103886,103886,PASS
+Total review records,99224,99224,PASS
+Total items,112650,112650,PASS
+Item fact row count,112650,112650,PASS
+Unique order IDs,99441,99441,PASS
+Total payment cents,1600887212,1600887212,PASS
+Total price_cents,1359164370,1359164370,PASS
+Total freight_cents,225190954,225190954,PASS
+Orders with zero item_count,775,775,PASS
+Orders with zero payment_entry_count,1,1,PASS
+Orders with zero review_record_count,768,768,PASS
+fact_orders.customer_id relationship,0,0,PASS
+fact_order_items.customer_id relationship,0,0,PASS
+fact_orders.purchase_date relationship,0,0,PASS
+fact_order_items.purchase_date relationship,0,0,PASS
+fact_orders.order_status relationship,0,0,PASS
+fact_order_items.order_status relationship,0,0,PASS
+fact_order_items.product_id relationship,0,0,PASS
+fact_order_items.seller_id relationship,0,0,PASS

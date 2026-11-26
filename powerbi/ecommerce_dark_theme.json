@@ -1,0 +1,17 @@
+
+{
+  "name": "E-Commerce 360 Dark Executive",
+  "dataColors": [
+    "#2DD4BF",
+    "#60A5FA",
+    "#A78BFA",
+    "#FBBF24",
+    "#F87171",
+    "#38BDF8",
+    "#34D399",
+    "#94A3B8"
+  ],
+  "background": "#0B1220",
+  "foreground": "#F1F5F9",
+  "tableAccent": "#2DD4BF"
+}

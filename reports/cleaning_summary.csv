@@ -1,0 +1,16 @@
+Metric,Value
+Total orders,99441
+Delivered orders,96478
+Orders with valid delivery duration,96470
+Orders eligible for on-time KPI,96470
+On-time deliveries,89936
+Delivered orders without valid duration,8
+Orders with no item records,775
+Orders with no payment records,1
+Orders with no review records,768
+Missing product categories,610
+Untranslated product categories,13
+Repeated review ID occurrences,814
+Repeated review-order pairs,0
+Exact duplicate review rows,0
+Invalid or missing review scores,0
